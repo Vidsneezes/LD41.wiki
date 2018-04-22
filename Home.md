@@ -1,1 +1,1 @@
-Welcome to the LD41 wiki!
+CHECK OUT THE USAGE LICENSE
